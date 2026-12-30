@@ -53,7 +53,7 @@
 
 ## 快速使用
 
-1. 前往右侧 **[Releases](https://github.com/zhouwei-1019/NVCustomRes/releases)** 页面下载最新版的 `NVIDIA自定义分辨率.exe`。
+1. 前往右侧 **[Releases](https://github.com/zhouwei-1019/NVCustomRes/releases)** 页面下载最新版的 `NVCustomRes.exe`。
 2. 放到桌面或任意目录，双击打开即可使用。
 3. 勾选你需要的分辨率（或新增自己的分辨率），点击底部任意应用按钮，重启或重新开机后即可在 **NVIDIA 控制面板** 和 **Windows 显示设置 / 游戏内分辨率选项** 中看到它们。
 
