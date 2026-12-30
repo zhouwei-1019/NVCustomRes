@@ -1,0 +1,18 @@
+# Build outputs (uploaded to GitHub Releases instead)
+*.exe
+*.pdb
+*.dll
+bin/
+obj/
+
+# Local backups & Python cache
+NV_Modes_Backup/
+__pycache__/
+*.pyc
+icon_preview.png
+
+# Editor / OS junk
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
